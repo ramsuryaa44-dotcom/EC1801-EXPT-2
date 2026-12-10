@@ -123,6 +123,7 @@ Output
 # OUTPUT
 <img width="1600" height="843" alt="WhatsApp Image 2026-12-10 at 10 17 45 PM" src="https://github.com/user-attachments/assets/b4df4c89-f487-4d58-b61a-c5f083231ff0" />
 
+<img width="1596" height="812" alt="WhatsApp Image 2026-12-10 at 10 17 45 PM (1)" src="https://github.com/user-attachments/assets/9c2f3bd8-c82e-4253-88e8-37f14a452285" />
 
  
 # Viva-Voce Questions
